@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "109138156221",
+    "firebase_url": "https://diprtest-d577c-default-rtdb.firebaseio.com",
+    "project_id": "diprtest-d577c",
+    "storage_bucket": "diprtest-d577c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109138156221:android:eb5390cbdd350b3ccf75d4",
+        "android_client_info": {
+          "package_name": "com.digi9.Apdipr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt_HHtq_U5hqusNxz5QhfCYvox7UzC4zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109138156221:android:af4a2c9373c76ec6cf75d4",
+        "android_client_info": {
+          "package_name": "com.digi9.edvt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt_HHtq_U5hqusNxz5QhfCYvox7UzC4zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
